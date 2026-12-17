@@ -7,37 +7,13 @@ Ask in Portuguese or English about presidential results, turnout, geography,
 and the available voting-log and TSE receipt diagnostics. The skill guides
 coverage checks, pagination, denominators, time zones, and interpretation.
 
-## Install in Claude Code
-
-Run in Claude Code:
-
-```text
-/plugin install arvor-eleicoes --marketplace ArvorCo/arvor-eleicoes
-```
-
-Review the normal plugin and connection permissions when prompted. This plugin
-has no hooks, shell commands, API keys, or bundled election databases.
-
-## Use in Claude chat
-
-Add this URL as a custom MCP connector:
-
-```text
-https://arvor.co/api/eleicoes/mcp
-```
-
-The server needs no sign-in. This repository is prepared for submission to the
-Claude directory; it is **not yet listed or approved**. Availability of custom
-connectors depends on your Claude plan and organization settings. Installing
-the skill alone does not automatically connect the server.
-
 ## Example questions
 
-- “What elections and geographic areas does this snapshot cover?”
-- “How many votes did Lula receive in the 2022 runoff? Separate Brazil from overseas voters.”
-- “Compare presidential votes and turnout in Rio Branco, Acre, in the 2026 runoff.”
-- “Show the complete voting, closing, and TSE receipt timeline, including the next day.”
-- “Explain the clock indicators and their coverage. What do they establish?”
+- "What elections and geographic areas does this snapshot cover?"
+- "How many votes did Lula receive in the 2022 runoff? Separate Brazil from overseas voters."
+- "Compare presidential votes and turnout in Rio Branco, Acre, in the 2026 runoff."
+- "Show the complete voting, closing, and TSE receipt timeline, including the next day."
+- "Explain the clock indicators and their coverage. What do they establish?"
 
 ## Coverage
 
@@ -88,17 +64,6 @@ Claude's own data handling is governed separately by Anthropic's terms and polic
 - [Data collection and reports](https://brasil.arvor.co/)
 - [Support and security contact](https://arvor.co/contato)
 - [Terms of service](https://arvor.co/eleicoes/termos)
-
-## Validation and directory status
-
-```sh
-claude plugin validate --strict .
-```
-
-Local package validation does not replace the directory's safety scan or policy
-review. A complete six-tool conversation test in Claude and the directory
-submission remain pending. The repository contains the client plugin; the hosted
-MCP implementation and datasets are maintained separately.
 
 ## License
 
